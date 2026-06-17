@@ -1,0 +1,55 @@
+/* Layout Spacing for Sticky Header */
+body {
+    padding-top: 106px; /* Adjust based on header height */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Banner Styling */
+.banner-area {
+    background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    width: 100%;
+}
+
+.banner-overlay {
+    background: rgba(0, 0, 0, 0.4);
+    height: 100%;
+}
+
+/* Section 1 Image Placeholder */
+.image-placeholder {
+    border-radius: 20px;
+    background-color: #e9ecef;
+    height: 300px;
+}
+
+/* 3. Section 3 Full Width Background */
+.cta-section {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-attachment: fixed;
+    width: 100%;
+    min-height: 400px;
+}
+
+/* Navigation Search Styling */
+.search-group {
+    position: relative;
+}
+
+.search-group .btn {
+    position: absolute;
+    right: 0;
+    top: 0;
+    border: none;
+    background: transparent;
+}
+
+/* Footer Link Hover */
+.footer-links a:hover {
+    color: #fff !important;
+    padding-left: 5px;
+    transition: 0.3s;
+}

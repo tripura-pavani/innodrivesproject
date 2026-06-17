@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Web Layout</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER -->
+    <header class="fixed-top shadow-sm">
+        <!-- Top Info Bar -->
+        <div class="bg-dark text-white py-2 d-none d-sm-block">
+            <div class="container d-flex justify-content-between align-items-center small">
+                <div class="contact-info">
+                    <span class="me-3"><i class="fas fa-envelope me-1"></i> info@company.com</span>
+                    <span><i class="fas fa-phone me-1"></i> +91 xxxxxxxxxx</span>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.facebook.com" class="text-white me-3" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" class="text-white me-3" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.twitter.com" class="text-white" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <!-- Main Navbar -->
+        <nav class="navbar navbar-expand-sm navbar-light bg-white">
+            <div class="container">
+                <img src="logo.png" alt="logo" width="100px" heigth="100px">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown">Services</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">UX/UI</a></li>
+                                <li><a class="dropdown-item" href="#">Backend Services</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#contact-section">Contact</a>
+                        </li>
+                    </ul>
+                    <!-- Search Box -->
+                    <form class="d-flex search-group">
+                        <input class="form-control" type="search" placeholder="Search...">
+                        <button class="btn" type="submit"><i class="fas fa-search"></i></button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 2. BANNER -->
+    <section class="banner-area">
+        <div class="banner-overlay d-flex align-items-center justify-content-center">
+            <div class="overlay-content text-center">
+                <h1 class="text-white display-4 fw-bold ">INNODRIVERS</h1>
+                <p class="lead text-white">Welcome, Build your creative ,responsive website with us.</p>          
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. BODY CONTAINER -->
+    <div class="body-container">
+        
+        <!-- Section 1: Info Block + Image Block (Changed to col-sm-6) -->
+        <section class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-sm-6 mb-4 mb-sm-0">
+                    <div class="p-4 bg-light rounded">
+                        <h2 class="mb-3 ">Our Mission</h2>
+                        <p>We provide high-quality frontend web development services</p>
+                        <button class="btn btn-outline-primary mt-2">Learn More</button>
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <img class="image-placeholds img-fluid rounded"  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWxTcQsGf6qqRqWOb9HMjESeJ4roJ6x-9A6A&s" alt="InnoDrivers web Design">                       
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Three Information Blocks (Changed to col-sm-4) -->
+        <section class="bg-light py-5 border-top border-bottom">
+            <div class="container text-center">
+                <h2 class="mb-5">Core Capabilities</h2>
+                <div class="row g-4">
+                    <div class="col-sm-4">
+                        <div class="card h-100 border-0 shadow-sm p-4">
+                            <i class="fas fa-laptop-code fa-3x mb-3 text-primary"></i>
+                            <h4>Web Design</h4>
+                            <p>Beautiful layouts for any device.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="card h-100 border-0 shadow-sm p-4">
+                            <i class="fas fa-mobile-screen fa-3x mb-3 text-primary"></i>
+                            <h4>Responsive</h4>
+                            <p>Optimized for small screens.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="card h-100 border-0 shadow-sm p-4">
+                            <i class="fas fa-search-dollar fa-3x mb-3 text-primary"></i>
+                            <h4>SEO Ready</h4>
+                            <p>Rank higher, faster.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Full Width Background -->
+        <section class="cta-section text-white text-center py-5 d-flex align-items-center">
+            <div class="container py-5">
+                <h2 class="display-5">Ready to Build Something Great?</h2>
+                <p class="lead mb-4">Click below to see a JavaScript interaction.</p>
+                <button class="btn btn-primary btn-lg px-5" id="actionBtn">Get Started</button>
+            </div>
+        </section>
+
+        <!-- Section 4: Map & Form (Changed to col-sm-6) -->
+        <section id="contact-section" class="container py-5">
+            <div class="row g-5">
+                <div class="col-sm-6">
+                    <h3 class="mb-4">Visit Us</h3>
+                    <div class="ratio ratio-4x3 rounded overflow-hidden shadow-sm">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3818.7834776443165!2d81.51599807492163!3d16.837094283959242!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a37b35461d025f1%3A0x7c40bfdee72b3807!2sSasi%20Institute%20of%20Technology%20%26%20Engineering.!5e0!3m2!1sen!2sin!4v1777650338318!5m2!1sen!2sin"  allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <h3 class="mb-4">Send a Message</h3>
+                    <form id="contactForm" class="p-4 bg-white border rounded shadow-sm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Full Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark w-100 py-2">Submit Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 4. FOOTER  -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-sm-4 mb-4">
+                    <h4 class="fw-bold mb-3 border-bottom border-secondary pb-2">InnoDrivers</h4>
+                    <p class="text-secondary small">Web solutions for small and large businesses.</p>
+                </div>
+                <div class="col-sm-4 mb-4">
+                    <h5 class="mb-3 border-bottom border-secondary pb-2">Main Menu</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#" class="text-secondary text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="col-sm-4 mb-4">
+                    <h5 class="mb-3 border-bottom border-secondary pb-2">Subscribe</h5>
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control bg-white border-secondary text-black" placeholder="Email" >
+                        <button class="btn btn-primary" type="button">Go</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top border-secondary pt-3 text-center">
+                <p class="small text-secondary mb-0">&copy; 2026 Company Name.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
